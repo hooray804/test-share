@@ -18,7 +18,7 @@ jobs:
       - name: Update Track Filter and Push
         run: |
           FILE="track.txt"
-          SOURCE_URL="https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/platforms/extension/chromium-mv3/filters/3.txt"
+          SOURCE_URL="https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/platforms/windows/filters/3.txt"
 
           git fetch origin main
           LOCAL_SHA=$(git rev-parse HEAD)
