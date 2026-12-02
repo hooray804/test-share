@@ -1,7 +1,7 @@
 ! Title: AdGuard Tracking Protection filter
 ! Description: The most comprehensive list of various online counters and web analytics tools. Use this filter if you do not want your actions on the Internet to be tracked.
-! Version: 2.1.16.85
-! TimeUpdated: 2026-12-02T05:09:57+00:00
+! Version: 2.1.16.89
+! TimeUpdated: 2026-12-02T18:12:56+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -565,6 +565,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||bids.ws^
 ||pv-track.venatus.com^
 ||cdn.diginetica.net^
 ||adcanvas.com^$third-party
@@ -124500,6 +124501,9 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||leeapk.com/koko-analytics-collect.php
+||leeapk.com/cdn-cgi/speculation
+||leeapk.com/cdn-cgi/trace
 ||southwindairlines.com/*/App.DTO.Telemetry.
 ||edreams.com.tr/marketing-channel/v*/track|
 ||edreams.com.tr/frontend-home/service/jslogger/log|
@@ -138688,6 +138692,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||allthelogs.com^
 ||alltypo.com^
 ||alluringbucket.com^
+||allycode.com^
 ||allycoop.com^
 ||almondbuns.com^
 ||alohamiles.com^
@@ -138884,6 +138889,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||boldbars.com^
 ||bonuscomplex.com^
 ||bookbeef.com^
+||bookroadtest.com^
 ||boomboomcloud.com^
 ||boostbehavior.com^
 ||boredcrown.com^
@@ -139067,6 +139073,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||cloverkeys.com^
 ||clumsycar.com^
 ||clutchcourses.com^
+||coachingalerts.com^
 ||coalkitchen.com^
 ||coalmerchants.com^
 ||coastersim.com^
@@ -139657,6 +139664,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||gracefulmilk.com^
 ||grainmass.com^
 ||gramcaptain.com^
+||grammarbaby.com^
 ||grandfatherguitar.com^
 ||grandkingdom.com^
 ||granlite.com^
