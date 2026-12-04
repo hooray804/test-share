@@ -1,7 +1,7 @@
 ! Title: AdGuard Tracking Protection filter
 ! Description: The most comprehensive list of various online counters and web analytics tools. Use this filter if you do not want your actions on the Internet to be tracked.
-! Version: 2.1.17.1
-! TimeUpdated: 2026-12-03T21:09:35+00:00
+! Version: 2.1.17.7
+! TimeUpdated: 2026-12-04T18:09:32+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -117208,6 +117208,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||datahighway-web.fancode.com^
 ||observability.x5.ru^
 ||pixel-pinger.aistrm.net^
 ||telemetry.*.oraclecloud.com^
@@ -124394,6 +124395,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||french-stream.net/hists/
 ||ads.x5media.ru/api/v*/pixel/
 ||online-serial.com/stat|
 ||online-serial.com/events|
@@ -134151,6 +134153,10 @@ d4?appid*type*
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! slides broken
+@@||rtoaster.jp^$script,domain=nishikawa1566.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/248893
+@@||miguvideo.com/mgs/websitev3/prd/*/js/fingerprint.js$domain=miguvideo.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248403
 @@||tourism.visitorlando.com^$domain=visitorlando.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248544
@@ -138579,6 +138585,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||allycode.com^
 ||allycoop.com^
 ||almondbuns.com^
+||almostunited.com^
 ||alohamiles.com^
 ||alongwindedguy.com^
 ||aloofmetal.com^
@@ -138738,6 +138745,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||birdskeeper.com^
 ||birthdaybelief.com^
 ||biscuitbox.net^
+||bisontanks.com^
 ||biztoolsbrief.com^
 ||blackbelted.com^
 ||blackrednecks.com^
@@ -138854,6 +138862,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||campcounselor.net^
 ||cannonborough.com^
 ||cannonchange.com^
+||cantpass.com^
 ||canvasandsocks.com^
 ||canyonpizza.net^
 ||capitalopera.com^
@@ -139064,6 +139073,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||crickball.com^
 ||crimsonmeadow.com^
 ||critictruck.com^
+||crochetboxes.com^
 ||crochetdivas.com^
 ||crookedcreature.com^
 ||crossseasent.com^
