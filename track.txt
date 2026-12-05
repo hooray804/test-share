@@ -1,7 +1,7 @@
 ! Title: AdGuard Tracking Protection filter
 ! Description: The most comprehensive list of various online counters and web analytics tools. Use this filter if you do not want your actions on the Internet to be tracked.
-! Version: 2.1.17.8
-! TimeUpdated: 2026-12-05T00:17:28+00:00
+! Version: 2.1.17.13
+! TimeUpdated: 2026-12-05T19:06:58+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -565,6 +565,8 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||stats.bingr.one^
+||wstats.cyou^
 ||pv-track.pxtrkapp.com^
 ||nmgassets.com^
 ||bids.ws^
@@ -123540,6 +123542,7 @@ charlestownwyllie.oaklawnnonantum.com^
 !+ NOT_OPTIMIZED
 /.well-known/private-click-measurement
 !
+/fdn/bootstrap/|$script
 /wp-json/mc-jtt/v1/o|
 /api/viewcontent.php?
 /.well-known/shopify/fec/produce
@@ -124395,6 +124398,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||subsplease.org/analytics
 ||french-stream.net/hists/
 ||ads.x5media.ru/api/v*/pixel/
 ||online-serial.com/stat|
@@ -139049,6 +139053,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||cosplaygalaxy.com^
 ||costumeoffers.com^
 ||costwinner.com^
+||countercommon.com^
 ||couponbright.com^
 ||couponrail.com^
 ||courageousbaby.com^
@@ -139125,6 +139130,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||dandyglow.com^
 ||dapperdiscussion.com^
 ||darkartsyoga.com^
+||darklinear.net^
 ||darngavel.com^
 ||dashingdrop.com^
 ||dataconsumed.com^
@@ -139214,6 +139220,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||dotshellmain.com^
 ||doubtdrawer.com^
 ||dq95d35.com^
+||dragcal.com^
 ||dragonbats.com^
 ||dragontamer.net^
 ||drainpaste.com^
