@@ -1,7 +1,7 @@
 ! Title: AdGuard Tracking Protection filter
 ! Description: The most comprehensive list of various online counters and web analytics tools. Use this filter if you do not want your actions on the Internet to be tracked.
-! Version: 2.1.18.31
-! TimeUpdated: 2026-12-20T00:18:39+00:00
+! Version: 2.1.18.39
+! TimeUpdated: 2026-12-21T10:10:15+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -565,6 +565,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||centinelanalytica.com^
 ||tryvisitor.com^$third-party
 ||rtbtrackie.com^
 ||agilesrv.com^
@@ -119275,6 +119276,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 ||e.getbageled.tech^
 ||e.getsteerco.com^
 ||e.gettankly.app^
+||e.higgsfield.ai^
 ||e.homeenergyatlas.com^
 ||e.houses-for-sale.co.il^
 ||e.incomestories.org^
@@ -126868,6 +126870,7 @@ prd.api.bleacherreport.com^
 ||collector.megaxh.com^
 ||collector.pi.spectrum.net^
 ||collector.prod.expedia.com^
+||collector.pulse-internal-pre.schibsted.io^
 ||collector.retailcrm.pro^
 ||collector.rn.de^
 ||collector.roistat.com^
@@ -126984,6 +126987,7 @@ prd.api.bleacherreport.com^
 ||data-collector.wefi.com^
 ||data.mob.com^
 ||datacollect*.abtasty.com^
+||dc.schibsted.io^
 ||dcs.maxthon.com^
 ||dct.mango-office.ru^
 ||dd6zx4ibq538k.cloudfront.net^
@@ -129430,7 +129434,11 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||analytics.twitter.com/measurement/personalization_id_sync
 ||kurocore.com/analytics.js
+||tenbizt.com/w3v?
+||tenbizt.com/w3v.gif?
+||tenbizt.com/wp-content/mu-plugins/pvc-fast/count.php
 ||ukkphczkthpiosuezgfj.supabase.co/rest/v*/rpc/track_view
 ||wa.versicherungen.check24.de/js/tracker.php
 ||hentaianimezone.com/cdn-cgi/rum
@@ -136798,6 +136806,8 @@ $cookie=bf_visit
 ! Bad:  ||monerominer.rocks^$third-party (should be in adservers.txt)
 !
 !
+! yoursurprise.de
+||yoursurprise.de^$cookie=ysp_uuid
 ! stuff.co.nz
 ||stuff.co.nz^$cookie=deviceuuid
 ! theedgesingapore.com
@@ -143693,6 +143703,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||airfryertricks.com^
 ||airplanecoffee.com^
 ||ak0gsh40.com^
+||alchemyjewels.com^
 ||alertgraph.com^
 ||aliasanvil.com^
 ||alikeaddition.com^
@@ -143856,6 +143867,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||bigfishapparel.com^
 ||biggerbling.com^
 ||bighornbasin.net^
+||bigpawdesigns.com^
 ||bigpicframing.com^
 ||bigwetbrush.com^
 ||bigworldfashion.com^
@@ -144220,6 +144232,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||crowdedmass.com^
 ||cruisetourist.com^
 ||crunchcontrol.com^
+||cryptcal.com^
 ||crypticgenius.com^
 ||crystalboulevard.com^
 ||crystaldewfarm.com^
@@ -144235,6 +144248,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||culturedcamera.com^
 ||culturedfeather.com^
 ||cumbersomecarpenter.com^
+||cuppadoodle.com^
 ||curatedtea.com^
 ||curbminers.com^
 ||curiouschalk.com^
@@ -144362,6 +144376,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||dq95d35.com^
 ||dragcal.com^
 ||dragonbats.com^
+||dragonlace.net^
 ||dragontamer.net^
 ||drainpaste.com^
 ||dramajib.com^
