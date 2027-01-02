@@ -1,7 +1,7 @@
 ! Title: AdGuard Tracking Protection filter
 ! Description: The most comprehensive list of various online counters and web analytics tools. Use this filter if you do not want your actions on the Internet to be tracked.
-! Version: 2.1.19.61
-! TimeUpdated: 2027-01-01T14:12:06+00:00
+! Version: 2.1.19.69
+! TimeUpdated: 2027-01-02T12:10:52+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -130491,7 +130491,6 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
-||api.agrd-tm.com/api/v*/event|
 ||matele.be/custom/jwevent/
 ||website-editor.net/performance/
 ||website-editor.net/feature/metrics
@@ -145266,6 +145265,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||clovehall.com^
 ||cloverkeys.com^
 ||clumsycar.com^
+||clustershy.com^
 ||clutchcourses.com^
 ||coachingalerts.com^
 ||coachingprep.com^
@@ -145348,6 +145348,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||cosmicsculptor.com^
 ||cosmosjackson.com^
 ||cosplaygalaxy.com^
+||costatips.com^
 ||costumeoffers.com^
 ||costwinner.com^
 ||countercommon.com^
@@ -145591,6 +145592,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||elasticchange.com^
 ||elderlytown.com^
 ||elegantboulevard.com^
+||elfbean.com^
 ||elitealb.com^
 ||elusivebreeze.com^
 ||elusivecascade.com^
@@ -145666,6 +145668,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||fabulousbooking.com^
 ||facilitatebreakfast.com^
 ||fadedsnow.com^
+||faileveryday.com^
 ||fairfeeling.com^
 ||fairiesbranch.com^
 ||fairygaze.com^
@@ -145757,6 +145760,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||flameuncle.com^
 ||flashtexting.com^
 ||flatpebble.com^
+||flauntsocial.com^
 ||fleathecat.com^
 ||flightark.com^
 ||flimsycircle.com^
@@ -145868,6 +145872,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||gaslessgrapes.com^
 ||gaudyairplane.com^
 ||gearbubbles.com^
+||gearhero.net^
 ||geckohost.net^
 ||geekactive.com^
 ||geekbackyard.com^
@@ -145961,6 +145966,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||guildalpha.com^
 ||guiltlessbasketball.com^
 ||gulliblegrip.com^
+||guruinsiders.com^
 ||gustocooking.com^
 ||gustygrandmother.com^
 ||haikusoap.com^
@@ -146048,6 +146054,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||hostwaves.com^
 ||hotelcloset.com^
 ||houseahoy.com^
+||houseinto.com^
 ||housewheels.com^
 ||howdoesthislook.com^
 ||howglam.com^
@@ -146312,6 +146319,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||manateemotors.com^
 ||mandalafairy.com^
 ||mangamad.com^
+||mangopinion.com^
 ||manilazoo.com^
 ||mansempire.com^
 ||mansionroar.com^
@@ -146699,6 +146707,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||poisedfuel.com^
 ||poisedpig.com^
 ||poisonoussnakes.com^
+||poketrials.com^
 ||polishedcrescent.com^
 ||polishedfolly.com^
 ||politeplanes.com^
@@ -146783,6 +146792,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||purposepipe.com^
 ||pursuitwomen.com^
 ||pyramidarts.net^
+||pythonedge.com^
 ||q20jqurls0y7gk8.info^
 ||quadquality.com^
 ||quantifygolf.com^
@@ -146857,6 +146867,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||recipediner.com^
 ||recipepile.net^
 ||recipepin.com^
+||recklesscoffee.com^
 ||reconditeprison.com^
 ||reconditerespect.com^
 ||recyclehits.com^
@@ -147164,6 +147175,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||smallershops.com^
 ||smartbuildnow.com^
 ||smartlifecafe.com^
+||smashingants.com^
 ||smashquartz.com^
 ||smashshoe.com^
 ||smashsurprise.com^
@@ -147338,6 +147350,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||stockerator.com^
 ||stockingsleet.com^
 ||stockingsneeze.com^
+||stockspairs.com^
 ||stocktheme.com^
 ||stomachscience.com^
 ||stonepole.com^
